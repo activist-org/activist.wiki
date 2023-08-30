@@ -1,1 +1,1 @@
-# Welcome to the activist community! 👋
+# Welcome to the activist community wiki! 👋
